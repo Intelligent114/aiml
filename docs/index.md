@@ -10,6 +10,12 @@ title: 课程首页
 
 ## 课程资料
 
+:::info[LAB2 截止时间延期]
+
+LAB2 的实验报告和代码提交截止时间延长至 **2026 年 11 月 30 日 06:00**。报告提交至 [Blackboard](https://bb.ustc.edu.cn/)，单个 `submission.py` 提交至 [OJ 的 LAB2](https://oj.temaurinum.moe/labs/lab2-frequency-learning/)。
+
+:::
+
 **11 月 10 日更新**　<a href="/assets/files/slides/Lec08_cluster.pdf" download>第 8 讲《聚类》课件</a> · <a href="/assets/files/alml-public/homework/hw1-solution.pdf" download>HW1 参考解答</a> · <a href="/assets/files/alml-public/labs/lab1/submission.py" download>LAB1 参考 submission.py</a>
 
 :::info[HW3 与 LAB3 已发布]
@@ -22,7 +28,7 @@ title: 课程首页
 
 :::info[HW2 与 LAB2 已发布]
 
-HW2 **神经网络与反向传播**和 LAB2 **神经网络如何学习不同频率的信号**现已开放，截止时间均为 **2026 年 11 月 23 日 06:00**。
+HW2 **神经网络与反向传播**的截止时间为 **2026 年 11 月 23 日 06:00**。LAB2 **神经网络如何学习不同频率的信号**的报告与代码截止时间延长至 **2026 年 11 月 30 日 06:00**。
 
 [HW2 题目与提交说明](./assignments.md)：将作业 PDF 提交至 [Blackboard](https://bb.ustc.edu.cn/)。[LAB2 实验文档、代码与数据](./labs.md)：报告提交至 Blackboard，单个 `submission.py` 提交至 [OJ](https://oj.temaurinum.moe/labs/lab2-frequency-learning/)。
 
