@@ -29,9 +29,9 @@ import {ScheduleEntry, ScheduleMonth} from '@site/src/components/CourseCalendar'
 
 <ScheduleMonth title="2026 年 11 月">
   <ScheduleEntry week="10" date="11 月 06 日" dateTime="2026-11-06" day="五" time="15:55–18:20" slides={<a href="https://aiml.temaurinum.moe/assets/files/slides/Lec08_cluster.pdf" download>Lecture 08：聚类 ↓</a>}>正常上课</ScheduleEntry>
-  <ScheduleEntry week="11" date="11 月 13 日" dateTime="2026-11-13" day="五" time="15:55–18:20" slides="待发布">正常上课</ScheduleEntry>
-  <ScheduleEntry week="12" date="11 月 20 日" dateTime="2026-11-20" day="五" time="15:55–18:20" slides={<a href="https://aiml.temaurinum.moe/assets/files/slides/Lec10_EM-GMM.pdf" download>Lecture 10：无监督学习 II（EM-GMM） ↓</a>}>正常上课</ScheduleEntry>
-  <ScheduleEntry week="13" date="11 月 27 日" dateTime="2026-11-27" day="五" time="15:55–18:20" slides="待发布">正常上课</ScheduleEntry>
+  <ScheduleEntry week="11" date="11 月 13 日" dateTime="2026-11-13" day="五" time="15:55–18:20" slides={<a href="https://aiml.temaurinum.moe/assets/files/slides/Lec09_EM.pdf" download>Lecture 09：无监督学习 II（EM） ↓</a>}>正常上课</ScheduleEntry>
+  <ScheduleEntry week="12" date="11 月 20 日" dateTime="2026-11-20" day="五" time="15:55–18:20" slides={<><a href="https://aiml.temaurinum.moe/assets/files/slides/Lec10_EM-GMM.pdf" download>Lecture 10：无监督学习 II（EM-GMM） ↓</a><br /><a href="https://aiml.temaurinum.moe/assets/files/slides/Lec11_PCA.pdf" download>Lecture 11：无监督学习 III（PCA） ↓</a></>}>正常上课</ScheduleEntry>
+  <ScheduleEntry week="13" date="11 月 27 日" dateTime="2026-11-27" day="五" time="15:55–18:20" slides={<><a href="https://aiml.temaurinum.moe/assets/files/slides/Lec12_SVM.pdf" download>Lecture 12：SVM ↓</a><br /><a href="https://aiml.temaurinum.moe/assets/files/slides/Lec13_Decision%20Tree.pdf" download>Lecture 13：决策树 ↓</a></>}>正常上课</ScheduleEntry>
 </ScheduleMonth>
 
 <ScheduleMonth title="2026 年 12 月">
