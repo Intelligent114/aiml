@@ -10,6 +10,14 @@ title: 课程首页
 
 ## 课程资料
 
+:::info[HW4 与 LAB4 材料已发布]
+
+[HW4《集成学习、搜索与序贯决策》](./assignments.md#hw4)和 [LAB4《多智能体协作强化学习》](./labs.md#lab4)的截止时间均为 **2027 年 1 月 4 日 06:00**。
+
+HW4 个人完成，作业 PDF 提交至 [Blackboard](https://bb.ustc.edu.cn/)。LAB4 为 **3–4 人小组大作业**，实验文档与开发包已可下载；**OJ 暂未开放提交**，分组绑定及开放时间另行通知。开放后每组每天共享两次提交额度，榜单保留组内最优的完整有效提交。
+
+:::
+
 :::info[LAB2 再次提交时间说明]
 
 LAB2 的正式截止时间为 **2026 年 11 月 23 日 06:00**。OJ 再次提交最晚时间为 **2026 年 11 月 30 日 06:00**，首次提交在此后仍可进行。迟交按正式截止时间计算。报告提交至 [Blackboard](https://bb.ustc.edu.cn/)，单个 `submission.py` 提交至 [OJ 的 LAB2](https://oj.temaurinum.moe/labs/lab2-frequency-learning/)。

@@ -15,6 +15,14 @@ title: 实验
 
 ## 实验总览
 
+:::info[LAB4 开发资料已发布]
+
+**多智能体协作强化学习**，**3–4 人一组**，截止时间为 **2027 年 1 月 4 日 06:00**。<a href="/assets/files/alml-public/labs/lab4.pdf" download>下载实验文档</a> · <a href="/assets/files/alml-public/labs/lab4-starter.zip" download>下载开发包 ZIP</a> · [学生仓库](https://github.com/Intelligent114/ALML_public/tree/main/LABs/LAB4)。
+
+**OJ 暂未开放提交**，教师完成分组绑定并通知开放后再提交。开放后，全组每天共享两次受理额度；[OJ 大作业页面](https://oj.temaurinum.moe/lab4.html)保留组内最优的完整有效提交。小组报告 PDF 和训练复现包提交至 [Blackboard](https://bb.ustc.edu.cn/)。
+
+:::
+
 :::info[LAB2 已正式发布]
 
 OJ 再次提交最晚时间为 2026 年 11 月 30 日 06:00。首次提交在此后仍可进行。迟交按正式截止时间计算。
@@ -43,7 +51,7 @@ OJ 再次提交最晚时间为 2026 年 11 月 30 日 06:00。首次提交在此
 | **LAB1** | 线性回归与正则化（单人） | **2026-10-19 06:00（北京时间）** | <a href="/assets/files/alml-public/labs/lab1.pdf" download>实验文档 ↓</a> · [代码与数据](https://github.com/Intelligent114/ALML_public/tree/main/LABs/LAB1) · <a href="/assets/files/alml-public/labs/lab1/submission.py" download>参考 submission.py ↓</a> · [Blackboard](https://bb.ustc.edu.cn/) · [OJ](https://oj.temaurinum.moe/) |
 | **LAB2** | 神经网络如何学习不同频率的信号（单人） | **2026-11-23 06:00** | <a href="/assets/files/alml-public/labs/lab2.pdf" download>实验文档 ↓</a> · [代码与数据](https://github.com/Intelligent114/ALML_public/tree/main/LABs/LAB2) · [Blackboard](https://bb.ustc.edu.cn/) · [OJ](https://oj.temaurinum.moe/labs/lab2-frequency-learning/) |
 | **LAB3** | 少量标签能否跨设备识别？（单人） | **2026-12-21 06:00** | <a href="/assets/files/alml-public/labs/lab3.pdf" download>实验文档 ↓</a> · [代码与公开数据](https://github.com/Intelligent114/ALML_public/tree/main/LABs/LAB3) · [Blackboard](https://bb.ustc.edu.cn/) · [OJ](https://oj.temaurinum.moe/labs/lab3-cross-device-recognition/) |
-| LAB4 | 搜索与强化学习博弈智能体（多人 Final Project） | — | — |
+| **LAB4** | 多智能体协作强化学习（3–4 人小组大作业） | **2027-01-04 06:00** | <a href="/assets/files/alml-public/labs/lab4.pdf" download>实验文档 ↓</a> · <a href="/assets/files/alml-public/labs/lab4-starter.zip" download>开发包 ZIP ↓</a> · [学生材料](https://github.com/Intelligent114/ALML_public/tree/main/LABs/LAB4) · [Blackboard](https://bb.ustc.edu.cn/) · [OJ（提交待开放）](https://oj.temaurinum.moe/lab4.html) |
 
 ## 已发布内容
 
@@ -77,6 +85,19 @@ LAB0 同时提供 Windows 与 macOS 操作说明，不要求 GPU。
 
 - **报告 50 分**。将 `学号-姓名-LAB3.pdf` 提交至 [Blackboard](https://bb.ustc.edu.cn/)。
 - **代码 30 分、跨设备性能 20 分**。只提交一个 `submission.py` 至 [OJ 的 LAB3](https://oj.temaurinum.moe/labs/lab3-cross-device-recognition/)。
+
+### LAB4 多智能体协作强化学习 {/* #lab4 */}
+
+3–4 人一组，训练厨房环境中的协作策略，比较同策略协作、陌生队友协作和新地图迁移的表现。网络结构、强化学习算法、训练地图、队友池及改进路线由小组决定；项目须包含通过环境交互学习的强化学习策略。允许规则和规划模块辅助，但须说明其作用并检验学习带来的实际改进。
+
+先阅读<a href="/assets/files/alml-public/labs/lab4.pdf" download>实验 PDF</a>，下载<a href="/assets/files/alml-public/labs/lab4-starter.zip" download>开发包 ZIP</a>，按说明在 Linux / WSL2 中创建 `ai3002-lab4` 环境。开发包包含环境文件、公开地图、生成规则、评估工具和 `src/submission.py` 接口；也可从[学生仓库](https://github.com/Intelligent114/ALML_public/tree/main/LABs/LAB4)获取。
+
+- **实验任务**：建立可复核的强化学习基准，检验两个改进方向，在独立的队友与地图集合上评估，并完成最终配置冻结、复现与分工记录。
+- **OJ 提交**：上传一个 ZIP，根目录包含 `submission.py`、推理所需模型权重和本组 Python 模块。压缩及解压大小均不超过 512 MiB，最多 2000 个文件。正式推理使用 CPU，详细接口与资源限制见实验文档。
+- **Blackboard 提交**：每组由一名代表上传小组报告 PDF 和训练复现压缩包；报告注明全体成员、分工及榜单采用的最优提交编号。
+- **提交额度与择优规则**：分组绑定后，组内任一已绑定成员均可提交，全组每天共享两次受理额度。系统按综合平均订单保留组内最优的完整有效提交，同值保留较早提交；较差或失败的新提交不会覆盖最优结果。组间按统一评测的相对表现排名。
+
+**OJ 提交、报告与训练复现包均于 2027 年 1 月 4 日 06:00 截止。OJ 当前暂未开放提交，分组名单与开放时间另行通知。**
 
 :::note[提问与提交]
 
