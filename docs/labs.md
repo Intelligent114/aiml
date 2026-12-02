@@ -7,12 +7,6 @@ title: 实验
 
 课程设置一次开发环境配置、三次单人实验和一次多人 Final Project。
 
-:::info[LAB0 已正式发布]
-
-截止时间为 **2026-09-21 06:00**。截止后仍可提交；每迟交 1 天，扣除该实验成绩的 10%。
-
-:::
-
 ## 实验总览
 
 :::info[LAB4 开发资料已发布]
@@ -20,28 +14,6 @@ title: 实验
 **多智能体协作强化学习**，**3–4 人一组**，截止时间为 **2027 年 1 月 4 日 06:00**。<a href="/assets/files/alml-public/labs/lab4.pdf" download>下载实验文档</a> · <a href="/assets/files/alml-public/labs/lab4-starter.zip" download>下载开发包 ZIP</a> · [学生仓库](https://github.com/Intelligent114/ALML_public/tree/main/LABs/LAB4)。
 
 **OJ 暂未开放提交**，教师完成分组绑定并通知开放后再提交。开放后，全组每天共享两次受理额度；[OJ 大作业页面](https://oj.temaurinum.moe/lab4.html)保留组内最优的完整有效提交。小组报告 PDF 和训练复现包提交至 [Blackboard](https://bb.ustc.edu.cn/)。
-
-:::
-
-:::info[LAB2 已正式发布]
-
-OJ 再次提交最晚时间为 2026 年 11 月 30 日 06:00。首次提交在此后仍可进行。迟交按正式截止时间计算。
-
-**神经网络如何学习不同频率的信号**，个人完成，CPU 即可。截止时间为 **2026 年 11 月 23 日 06:00**。<a href="/assets/files/alml-public/labs/lab2.pdf" download>下载实验文档</a>，并从[学生仓库](https://github.com/Intelligent114/ALML_public/tree/main/LABs/LAB2)获取代码、数据和环境文件。
-
-实验报告上传 [Blackboard](https://bb.ustc.edu.cn/)，单个 `submission.py` 上传 [OJ 的 LAB2](https://oj.temaurinum.moe/labs/lab2-frequency-learning/)，不接收其他文件。
-
-**10 月 23 日更新：**最终性能基准调整为 `scale=0.25, lr=0.003, lam=0`，已有提交统一重评。性能分仍为 10 分，按基准与提交的汇总 RMSE 比例折算；代码 40 分、报告 50 分及 800 次更新预算不变。请使用更新后的实验文档，观察阶段的对照配置不变。
-
-**10 月 24 日文档更正：**将原评分表中的“复现与独立核验 2 分”明确标注为任务六，报告六项分值为 **8 + 12 + 14 + 10 + 4 + 2 = 50 分**。该项包括复现记录 1 分、AI 使用说明及可复核自检 1 分；可引用已有核验，无需新增实验。
-
-任务一的梯度核验说明也已补全：分别列出“有限差分与 NumPy”和“PyTorch 与 NumPy”的比较公式及阈值，并说明检查输出与报告要求。
-
-:::
-
-:::info[LAB1 已正式发布]
-
-截止时间为 **2026 年 10 月 19 日 06:00（北京时间）**，报告与代码适用同一截止时间。实验报告上传 [Blackboard](https://bb.ustc.edu.cn/)，`submission.py` 单独上传 [OJ](https://oj.temaurinum.moe/)，不接收其他文件。
 
 :::
 
@@ -76,6 +48,7 @@ LAB0 同时提供 Windows 与 macOS 操作说明，不要求 GPU。
 - **报告 50 分**：将 `学号-姓名-LAB2.pdf` 上传至 [Blackboard](https://bb.ustc.edu.cn/)。
 - **代码 40 分、最终性能 10 分**：仅将 `submission.py` 上传至 [OJ 的 LAB2](https://oj.temaurinum.moe/labs/lab2-frequency-learning/)。最终配置写入 `get_config()`，OJ 使用该配置统一重新训练并评测。
 - 报告与代码截止时间均为 **2026 年 11 月 23 日 06:00**。不接收模型、结果目录、压缩包或其他代码；完整步骤见[实验运行说明](https://github.com/Intelligent114/ALML_public/blob/main/LABs/LAB2/README.md)。
+- OJ 再次提交最晚时间为 **2026 年 11 月 30 日 06:00**，首次提交在此后仍可进行；迟交按正式截止时间计算。
 
 ### LAB3 少量标签能否跨设备识别？ {/* #lab3 */}
 

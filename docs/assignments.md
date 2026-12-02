@@ -9,31 +9,11 @@ title: 作业
 
 正式书面作业以人工批改为主。每次作业最多包含一道适度超过课堂范围的拓展题，题目会给出必要背景，使其仍可从本次作业的课内知识出发完成。
 
-:::info[HW0 已正式发布]
-
-截止时间为 **2026-09-21 06:00**，请提交至 [Blackboard](https://bb.ustc.edu.cn/)。截止后仍可提交；每迟交 1 天，扣除该作业成绩的 10%。
-
-[HW0 公开版参考解答](https://aiml.temaurinum.moe/assets/files/alml-public/homework/hw0-solution.pdf)已发布，包含完整题目与推导，供核对与复习使用。
-
-:::
-
 ## 作业总览
 
 :::info[HW4 已正式发布]
 
 HW4 **集成学习、搜索与序贯决策**，截止时间为 **2027 年 1 月 4 日 06:00**。<a href="/assets/files/alml-public/homework/hw4.pdf" download>下载题目 PDF</a>，将 `学号-姓名-HW4.pdf` 提交至 [Blackboard](https://bb.ustc.edu.cn/)。
-
-:::
-
-:::info[HW2 已正式发布]
-
-HW2 **神经网络与反向传播**，截止时间为 **2026 年 11 月 23 日 06:00**。<a href="/assets/files/alml-public/homework/hw2.pdf" download>下载题目 PDF</a>，将 `学号-姓名-HW2.pdf` 提交至 [Blackboard](https://bb.ustc.edu.cn/)。
-
-:::
-
-:::info[HW1 已正式发布]
-
-截止时间为 **2026 年 10 月 19 日 06:00（北京时间）**。将 `学号-姓名-HW1.pdf` 提交至 [Blackboard](https://bb.ustc.edu.cn/)。
 
 :::
 
