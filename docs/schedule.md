@@ -35,7 +35,7 @@ import {ScheduleEntry, ScheduleMonth} from '@site/src/components/CourseCalendar'
 </ScheduleMonth>
 
 <ScheduleMonth title="2026 年 12 月">
-  <ScheduleEntry week="14" date="12 月 04 日" dateTime="2026-12-04" day="五" time="15:55–18:20" slides="待发布">正常上课</ScheduleEntry>
+  <ScheduleEntry week="14" date="12 月 04 日" dateTime="2026-12-04" day="五" time="15:55–18:20" slides={<a href="https://aiml.temaurinum.moe/assets/files/slides/Lec14_Ensumble.pdf" download>Lecture 14：集成学习 ↓</a>}>正常上课</ScheduleEntry>
   <ScheduleEntry week="15" date="12 月 11 日" dateTime="2026-12-11" day="五" time="15:55–18:20" slides="待发布">正常上课</ScheduleEntry>
   <ScheduleEntry week="16" date="12 月 18 日" dateTime="2026-12-18" day="五" time="15:55–18:20" slides="待发布">正常上课</ScheduleEntry>
   <ScheduleEntry week="17" date="12 月 25 日" dateTime="2026-12-25" day="五" time="15:55–18:20" slides="待发布">正常上课</ScheduleEntry>
